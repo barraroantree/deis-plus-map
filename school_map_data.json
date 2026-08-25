@@ -1,0 +1,4808 @@
+[
+  {
+    "roll": "00752A",
+    "name": "CENTRAL SENIOR MXD N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3515,
+    "lon": -6.256
+  },
+  {
+    "roll": "00856M",
+    "name": "SCOIL NAOMH MICHEAL",
+    "county": "Longford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.7295,
+    "lon": -7.7952
+  },
+  {
+    "roll": "00934G",
+    "name": "PRESENTATION CONVENT (JNR)",
+    "county": "Westmeath",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.5284,
+    "lon": -7.3426
+  },
+  {
+    "roll": "01013N",
+    "name": "SCOIL CROI IOSA",
+    "county": "Galway",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2742,
+    "lon": -9.0625
+  },
+  {
+    "roll": "01086R",
+    "name": "S N POL NAOFA",
+    "county": "Roscommon",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.7651,
+    "lon": -8.4837
+  },
+  {
+    "roll": "01285A",
+    "name": "TIPPERARY JNR BN S",
+    "county": "Tipperary",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.4782,
+    "lon": -8.1587
+  },
+  {
+    "roll": "01594N",
+    "name": "ST JOHNS",
+    "county": "Tipperary",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 52.9599,
+    "lon": -7.7999
+  },
+  {
+    "roll": "01795A",
+    "name": "CENTRAL INFS SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3512,
+    "lon": -6.2559
+  },
+  {
+    "roll": "01862M",
+    "name": "TIPPERARY G N S",
+    "county": "Tipperary",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.4778,
+    "lon": -8.1593
+  },
+  {
+    "roll": "03220F",
+    "name": "MERCY PRIMARY SCHOOL",
+    "county": "Offaly",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.093,
+    "lon": -7.9097
+  },
+  {
+    "roll": "03633H",
+    "name": "SCOIL NÁISIÚNTA BHANTIARNA LOURDES",
+    "county": "Wexford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.6512,
+    "lon": -6.6541
+  },
+  {
+    "roll": "03917V",
+    "name": "NAOMH PADRAIG BOYS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3434,
+    "lon": -6.2253
+  },
+  {
+    "roll": "04515G",
+    "name": "SCOIL AN LINBH IOSA",
+    "county": "Galway",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2757,
+    "lon": -9.0538
+  },
+  {
+    "roll": "05933G",
+    "name": "PRESENTATION PRIMARY SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3483,
+    "lon": -6.2718
+  },
+  {
+    "roll": "05940D",
+    "name": "SCOIL URSULA",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.8959,
+    "lon": -8.4141
+  },
+  {
+    "roll": "06936R",
+    "name": "ST JOHNS CONVENT",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.6619,
+    "lon": -8.6164
+  },
+  {
+    "roll": "07183W",
+    "name": "ST JOSEPHS GIRLS N.S.",
+    "county": "Laois",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.1131,
+    "lon": -7.3189
+  },
+  {
+    "roll": "07246U",
+    "name": "Ravenswell Primary School",
+    "county": "Wicklow",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2089,
+    "lon": -6.1096
+  },
+  {
+    "roll": "07315N",
+    "name": "HOLY FAMILY SNR",
+    "county": "Clare",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.8419,
+    "lon": -8.9813
+  },
+  {
+    "roll": "07546J",
+    "name": "GOLDENBRIDGE CONVENT",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3367,
+    "lon": -6.3191
+  },
+  {
+    "roll": "07636K",
+    "name": "ST FINTANS N S",
+    "county": "Laois",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.9985,
+    "lon": -7.4798
+  },
+  {
+    "roll": "07722D",
+    "name": "ST PETERS N S SNR",
+    "county": "Westmeath",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.4217,
+    "lon": -7.9427
+  },
+  {
+    "roll": "08221J",
+    "name": "ST SENANS NATIONAL SCH",
+    "county": "Wexford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 52.5045,
+    "lon": -6.5567
+  },
+  {
+    "roll": "08490N",
+    "name": "ST CLARES PRIMARY SCHOOL",
+    "county": "Cavan",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.9918,
+    "lon": -7.357
+  },
+  {
+    "roll": "09432E",
+    "name": "ST JOSEPHS PRIMARY SCHOOL",
+    "county": "Tipperary",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.4794,
+    "lon": -8.1624
+  },
+  {
+    "roll": "09932B",
+    "name": "STANHOPE STREET PRIMARY SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3524,
+    "lon": -6.2826
+  },
+  {
+    "roll": "10595Q",
+    "name": "KILBARRON N S",
+    "county": "Donegal",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 54.4987,
+    "lon": -8.1808
+  },
+  {
+    "roll": "10771K",
+    "name": "COBH N S",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.852,
+    "lon": -8.2872
+  },
+  {
+    "roll": "11578V",
+    "name": "CITY QUAY NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3466,
+    "lon": -6.2513
+  },
+  {
+    "roll": "11872V",
+    "name": "Clochar na Toirbhirte",
+    "county": "Tipperary",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.3479,
+    "lon": -7.4117
+  },
+  {
+    "roll": "12370C",
+    "name": "ST BRENDANS MONASTERY",
+    "county": "Offaly",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.0906,
+    "lon": -7.9124
+  },
+  {
+    "roll": "12448N",
+    "name": "GARDINER STREET CONVENT",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3581,
+    "lon": -6.2589
+  },
+  {
+    "roll": "12683A",
+    "name": "ST. JOHNS NATIONAL SCHOOL",
+    "county": "Longford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.7326,
+    "lon": -7.8003
+  },
+  {
+    "roll": "12975N",
+    "name": "ST JOSEPHS CONVENT",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.4479,
+    "lon": -9.0595
+  },
+  {
+    "roll": "13031I",
+    "name": "ST JOSEPHS CONVENT N S",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.3546,
+    "lon": -8.6859
+  },
+  {
+    "roll": "13118U",
+    "name": "CLARA CONVENT N S",
+    "county": "Offaly",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3422,
+    "lon": -7.604
+  },
+  {
+    "roll": "13198V",
+    "name": "ST ANNES CON N S",
+    "county": "Roscommon",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.7663,
+    "lon": -8.4864
+  },
+  {
+    "roll": "13343E",
+    "name": "SCOIL BHRIDE",
+    "county": "Laois",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.0002,
+    "lon": -7.477
+  },
+  {
+    "roll": "13611D",
+    "name": "PRESENTATION PRIMARY SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3357,
+    "lon": -6.2763
+  },
+  {
+    "roll": "13696O",
+    "name": "ST VINCENTS CONVENT N S",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.9059,
+    "lon": -8.48
+  },
+  {
+    "roll": "13980L",
+    "name": "S N B TOGHER CORK",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.8742,
+    "lon": -8.4964
+  },
+  {
+    "roll": "14556D",
+    "name": "South City CNS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3404,
+    "lon": -6.2672
+  },
+  {
+    "roll": "14651U",
+    "name": "CASTLETOWN RD CONVENT",
+    "county": "Louth",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 54.0108,
+    "lon": -6.4051
+  },
+  {
+    "roll": "14952L",
+    "name": "MUIRE GAN SMAL",
+    "county": "Kerry",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.2295,
+    "lon": -9.4594
+  },
+  {
+    "roll": "15046I",
+    "name": "ST STEPHENS N S",
+    "county": "Waterford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.2597,
+    "lon": -7.1144
+  },
+  {
+    "roll": "15056L",
+    "name": "S N SAN VINSEANN CAILIN",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3574,
+    "lon": -6.2466
+  },
+  {
+    "roll": "15253N",
+    "name": "ST PATRICKS GIRLS NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3433,
+    "lon": -6.2256
+  },
+  {
+    "roll": "15320C",
+    "name": "ST MICHAELS NS",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.6589,
+    "lon": -8.6223
+  },
+  {
+    "roll": "15676S",
+    "name": "PADRAIG NAOFA N S",
+    "county": "Wicklow",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.9786,
+    "lon": -6.0472
+  },
+  {
+    "roll": "15816I",
+    "name": "ST VINCENTS INF BOYS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3571,
+    "lon": -6.2469
+  },
+  {
+    "roll": "16070K",
+    "name": "MOUNTMELLICK BOYS N S",
+    "county": "Laois",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.1132,
+    "lon": -7.3191
+  },
+  {
+    "roll": "16080N",
+    "name": "S N PHADRAIG NAOFA",
+    "county": "Carlow",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.8033,
+    "lon": -6.7327
+  },
+  {
+    "roll": "16100Q",
+    "name": "MERCY CONVENT N S",
+    "county": "Meath",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.6503,
+    "lon": -6.6877
+  },
+  {
+    "roll": "16264A",
+    "name": "ABBEYFEALE B N S 1",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.386,
+    "lon": -9.3019
+  },
+  {
+    "roll": "16469S",
+    "name": "St Nicholas Monastery NS",
+    "county": "Louth",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 54.0102,
+    "lon": -6.4055
+  },
+  {
+    "roll": "16639R",
+    "name": "SN DEAGHAN O CEALLAIGH",
+    "county": "Westmeath",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.4237,
+    "lon": -7.9539
+  },
+  {
+    "roll": "16680O",
+    "name": "SCOIL COLMCILLE",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.9014,
+    "lon": -8.4831
+  },
+  {
+    "roll": "16681Q",
+    "name": "Scoil na mBraithre Boys Snr Sch",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.3549,
+    "lon": -8.6795
+  },
+  {
+    "roll": "16695E",
+    "name": "SCOIL NA MBRATHAR BOYS SENIOR SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3505,
+    "lon": -6.2768
+  },
+  {
+    "roll": "16715H",
+    "name": "ST JOHN THE BAPTIST BOYS N S",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 52.6633,
+    "lon": -8.6146
+  },
+  {
+    "roll": "16725K",
+    "name": "S N Mhuire na mBraithre",
+    "county": "Tipperary",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.3496,
+    "lon": -7.4147
+  },
+  {
+    "roll": "16732H",
+    "name": "SCOIL NAOMH SEOSAMH",
+    "county": "Waterford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.0878,
+    "lon": -7.6229
+  },
+  {
+    "roll": "16786H",
+    "name": "ST BRIGIDS PRIMARY SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3388,
+    "lon": -6.2749
+  },
+  {
+    "roll": "16910F",
+    "name": "SCOIL IOSAGAIN",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.6589,
+    "lon": -8.6223
+  },
+  {
+    "roll": "16928B",
+    "name": "S N NAOMH PHILOMENA",
+    "county": "Offaly",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2777,
+    "lon": -7.49
+  },
+  {
+    "roll": "16943U",
+    "name": "NIOCHLAS N S",
+    "county": "Galway",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2674,
+    "lon": -9.0578
+  },
+  {
+    "roll": "16964F",
+    "name": "SCOIL MHUIRE OGH 1",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3304,
+    "lon": -6.2964
+  },
+  {
+    "roll": "16983J",
+    "name": "S N NAOMH CILLIN",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3251,
+    "lon": -6.3458
+  },
+  {
+    "roll": "16988T",
+    "name": "CHRIST THE KING B N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3636,
+    "lon": -6.2852
+  },
+  {
+    "roll": "16989V",
+    "name": "CHRIST THE KING GIRLS SENIOR SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3637,
+    "lon": -6.2859
+  },
+  {
+    "roll": "17024I",
+    "name": "Scoil na Croise Naofa",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 51.8944,
+    "lon": -8.402
+  },
+  {
+    "roll": "17045Q",
+    "name": "ST PATRICKS B N S",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.9076,
+    "lon": -8.4547
+  },
+  {
+    "roll": "17060M",
+    "name": "CONVENT OF MERCY N S",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.3872,
+    "lon": -9.2958
+  },
+  {
+    "roll": "17104G",
+    "name": "ST FRANCIS JUNIOR NATIONAL SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.4035,
+    "lon": -6.2049
+  },
+  {
+    "roll": "17110B",
+    "name": "NAOMH LORCAN O TUATHAIL SENIOR BOYS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3531,
+    "lon": -6.2438
+  },
+  {
+    "roll": "17221K",
+    "name": "SN COLMCILLE",
+    "county": "Galway",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3015,
+    "lon": -9.0189
+  },
+  {
+    "roll": "17276M",
+    "name": "Scoil na mBraithre",
+    "county": "Tipperary",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.4783,
+    "lon": -8.1636
+  },
+  {
+    "roll": "17277O",
+    "name": "ST EDWARDS N S",
+    "county": "Sligo",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 54.2806,
+    "lon": -8.4666
+  },
+  {
+    "roll": "17326B",
+    "name": "SN NAOMH FEIDHLIM BOYS SNR SCH",
+    "county": "Cavan",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.991,
+    "lon": -7.3636
+  },
+  {
+    "roll": "17356K",
+    "name": "OUR LADY OF GOOD COUNSEL SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3306,
+    "lon": -6.3168
+  },
+  {
+    "roll": "17459U",
+    "name": "CHRIST THE KING I G",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3637,
+    "lon": -6.2859
+  },
+  {
+    "roll": "17464N",
+    "name": "Fionnbarra Naofa B.N.S.",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3691,
+    "lon": -6.2976
+  },
+  {
+    "roll": "17465P",
+    "name": "DOMINICAN CONVENT GIRLS SENIOR SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3699,
+    "lon": -6.3071
+  },
+  {
+    "roll": "17466R",
+    "name": "ST CATHERINES INFANT SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3703,
+    "lon": -6.3072
+  },
+  {
+    "roll": "17603B",
+    "name": "SCOIL IOSAGAIN BOYS SENIOR",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.33,
+    "lon": -6.2873
+  },
+  {
+    "roll": "17683C",
+    "name": "MUIRE OG 2 LORETO CON",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3304,
+    "lon": -6.2964
+  },
+  {
+    "roll": "17732M",
+    "name": "SCOIL CHIARAIN",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.374,
+    "lon": -6.2149
+  },
+  {
+    "roll": "17737W",
+    "name": "OUR LADY QUEEN OF PEACE SCHOOL",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 52.649,
+    "lon": -8.622
+  },
+  {
+    "roll": "17782E",
+    "name": "S N BRIDE NAOFA",
+    "county": "Galway",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.2735,
+    "lon": -9.0715
+  },
+  {
+    "roll": "17881G",
+    "name": "SCOIL UI CHONAILL BOYS SENIORS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3593,
+    "lon": -6.2515
+  },
+  {
+    "roll": "17945G",
+    "name": "SCOIL NAOMH CHAITRIONA",
+    "county": "Donegal",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 54.5014,
+    "lon": -8.1862
+  },
+  {
+    "roll": "17951B",
+    "name": "COURTENAY NATIONAL SCHOOL",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.4538,
+    "lon": -9.057
+  },
+  {
+    "roll": "17957N",
+    "name": "HOLY FAMILY JUNIOR SCHOOL",
+    "county": "Clare",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.8425,
+    "lon": -8.9811
+  },
+  {
+    "roll": "17969U",
+    "name": "S N MHUIRE",
+    "county": "Meath",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.6542,
+    "lon": -6.6911
+  },
+  {
+    "roll": "18057F",
+    "name": "SCOIL MHUIRE",
+    "county": "Offaly",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2717,
+    "lon": -7.4999
+  },
+  {
+    "roll": "18059J",
+    "name": "BAILIEBORO N S",
+    "county": "Cavan",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.9159,
+    "lon": -6.9749
+  },
+  {
+    "roll": "18076J",
+    "name": "SCOIL NÁISIÚNTA MUIRE GAN SMÁL",
+    "county": "Donegal",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 54.8294,
+    "lon": -7.4854
+  },
+  {
+    "roll": "18137D",
+    "name": "S N Naomh Feargal Boys Senior",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3876,
+    "lon": -6.3068
+  },
+  {
+    "roll": "18153B",
+    "name": "S N PADRAIG NAOFA C",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.9083,
+    "lon": -8.4545
+  },
+  {
+    "roll": "18154D",
+    "name": "S N PADRAIG NAOFA",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.9076,
+    "lon": -8.4547
+  },
+  {
+    "roll": "18177P",
+    "name": "SCOIL AINE NAOFA",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 52.5248,
+    "lon": -8.9398
+  },
+  {
+    "roll": "18178R",
+    "name": "ST JOSEPHS CONVENT",
+    "county": "Longford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.7259,
+    "lon": -7.7944
+  },
+  {
+    "roll": "18205R",
+    "name": "Finglas Parochial National School",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3884,
+    "lon": -6.3035
+  },
+  {
+    "roll": "18212O",
+    "name": "Scoil na Maighdine Mhuire",
+    "county": "Westmeath",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.5284,
+    "lon": -7.3426
+  },
+  {
+    "roll": "18217B",
+    "name": "SCOIL PADRE PIO N S",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 51.9071,
+    "lon": -8.4922
+  },
+  {
+    "roll": "18233W",
+    "name": "St Johns Parochial School",
+    "county": "Kerry",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.2713,
+    "lon": -9.7038
+  },
+  {
+    "roll": "18247K",
+    "name": "S N Mhuire na mBraithre",
+    "county": "Kerry",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.2727,
+    "lon": -9.6988
+  },
+  {
+    "roll": "18288B",
+    "name": "SCOIL MHICHIL NAOFA",
+    "county": "Kildare",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.9939,
+    "lon": -6.9808
+  },
+  {
+    "roll": "18345K",
+    "name": "S N IOSEF NAOFA",
+    "county": "Tipperary",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.9389,
+    "lon": -7.7843
+  },
+  {
+    "roll": "18360G",
+    "name": "SCOIL BHREANDAIN",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3843,
+    "lon": -6.1962
+  },
+  {
+    "roll": "18361I",
+    "name": "SN CAITRIONA GIRLS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.385,
+    "lon": -6.1981
+  },
+  {
+    "roll": "18362K",
+    "name": "S N CAITRIONA NAIONAIN",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3851,
+    "lon": -6.1989
+  },
+  {
+    "roll": "18364O",
+    "name": "St Patrick's National School",
+    "county": "Offaly",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3398,
+    "lon": -7.0628
+  },
+  {
+    "roll": "18377A",
+    "name": "IOSEF NAOFA",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.1447,
+    "lon": -8.2802
+  },
+  {
+    "roll": "18386B",
+    "name": "MARIST NATIONAL SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3261,
+    "lon": -6.2933
+  },
+  {
+    "roll": "18405C",
+    "name": "S N PHOIL NAOFA",
+    "county": "Westmeath",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.4205,
+    "lon": -7.9424
+  },
+  {
+    "roll": "18424G",
+    "name": "SCOIL NAIS IOSEF NAOFA",
+    "county": "Carlow",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.8389,
+    "lon": -6.9234
+  },
+  {
+    "roll": "18462O",
+    "name": "SCOIL LORCAIN BNS",
+    "county": "Waterford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.2431,
+    "lon": -7.106
+  },
+  {
+    "roll": "18464S",
+    "name": "St. Peter's Primary School",
+    "county": "Wicklow",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.207,
+    "lon": -6.1176
+  },
+  {
+    "roll": "18477E",
+    "name": "Scoil na mBrathar",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3414,
+    "lon": -6.2735
+  },
+  {
+    "roll": "18509O",
+    "name": "An Teaghlaigh Naofa Girls Junior National School",
+    "county": "Waterford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.2604,
+    "lon": -7.1244
+  },
+  {
+    "roll": "18524K",
+    "name": "S N NAOMH BRIGHDE BUACH",
+    "county": "Offaly",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2723,
+    "lon": -7.5006
+  },
+  {
+    "roll": "18566D",
+    "name": "S N ATHAIR MAITIU C",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.8743,
+    "lon": -8.4968
+  },
+  {
+    "roll": "18585H",
+    "name": "S N Banrion na nAingeal 1",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3464,
+    "lon": -6.3612
+  },
+  {
+    "roll": "18653V",
+    "name": "SCOIL NAOMH IOSEF",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 52.5255,
+    "lon": -8.9392
+  },
+  {
+    "roll": "18682F",
+    "name": "ST CANICES B N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3892,
+    "lon": -6.292
+  },
+  {
+    "roll": "18683H",
+    "name": "ST CANICES G N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3895,
+    "lon": -6.2968
+  },
+  {
+    "roll": "18689T",
+    "name": "OUR LADY OF MERCY SENIOR P.S.",
+    "county": "Waterford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.2604,
+    "lon": -7.1244
+  },
+  {
+    "roll": "18734V",
+    "name": "Realt na Maidine",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.879,
+    "lon": -8.4793
+  },
+  {
+    "roll": "18737E",
+    "name": "SCOIL BHRIDE",
+    "county": "Donegal",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 54.8614,
+    "lon": -7.6702
+  },
+  {
+    "roll": "18786R",
+    "name": "SCOIL IOSAGAIN",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 51.9108,
+    "lon": -8.485
+  },
+  {
+    "roll": "18797W",
+    "name": "St. Joseph's N.S.",
+    "county": "Offaly",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2815,
+    "lon": -7.4948
+  },
+  {
+    "roll": "18843D",
+    "name": "Bainrion na nAingal 2",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3464,
+    "lon": -6.3612
+  },
+  {
+    "roll": "18910P",
+    "name": "Bantiarna na mBuanna Boys",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.389,
+    "lon": -6.2683
+  },
+  {
+    "roll": "18911R",
+    "name": "Bantiarna na mBuanna Girls",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3887,
+    "lon": -6.2666
+  },
+  {
+    "roll": "18968A",
+    "name": "ST MALACHYS B N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3882,
+    "lon": -6.1806
+  },
+  {
+    "roll": "18969C",
+    "name": "ST EITHNES SENIOR GIRLS NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3895,
+    "lon": -6.1808
+  },
+  {
+    "roll": "19015R",
+    "name": "ST JOSEPHS G N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3952,
+    "lon": -6.3099
+  },
+  {
+    "roll": "19037E",
+    "name": "ST MONICAS N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3894,
+    "lon": -6.1806
+  },
+  {
+    "roll": "19197D",
+    "name": "ST KEVINS B N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.396,
+    "lon": -6.3093
+  },
+  {
+    "roll": "19208F",
+    "name": "HOLY SPIRIT B N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3959,
+    "lon": -6.2699
+  },
+  {
+    "roll": "19209H",
+    "name": "SN an Spioraid Naiomh C",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3956,
+    "lon": -6.2711
+  },
+  {
+    "roll": "19215C",
+    "name": "S N ARD MHUIRE C",
+    "county": "Louth",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.7112,
+    "lon": -6.3599
+  },
+  {
+    "roll": "19242F",
+    "name": "OUR LADY OF VICTORIES INFANT N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3887,
+    "lon": -6.2671
+  },
+  {
+    "roll": "19246N",
+    "name": "S N AN TSLANAITHEORA B",
+    "county": "Louth",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 54.0064,
+    "lon": -6.4153
+  },
+  {
+    "roll": "19247P",
+    "name": "S N AN TSLANAITHEORA C",
+    "county": "Louth",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 54.0064,
+    "lon": -6.4153
+  },
+  {
+    "roll": "19297H",
+    "name": "CROMCASTLE GREEN B N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3949,
+    "lon": -6.22
+  },
+  {
+    "roll": "19298J",
+    "name": "SCOIL NAIS IDE CAILINI",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3952,
+    "lon": -6.22
+  },
+  {
+    "roll": "19302U",
+    "name": "S N na Maighdine Muire B",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3957,
+    "lon": -6.2604
+  },
+  {
+    "roll": "19303W",
+    "name": "VIRGIN MARY GIRLS NATIONAL SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3958,
+    "lon": -6.261
+  },
+  {
+    "roll": "19390U",
+    "name": "ST MARKS SEN NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2871,
+    "lon": -6.3873
+  },
+  {
+    "roll": "19426P",
+    "name": "S N MHARCUIS B",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 51.9112,
+    "lon": -8.4577
+  },
+  {
+    "roll": "19427R",
+    "name": "S N BHREANNDAIN C",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 51.9103,
+    "lon": -8.4647
+  },
+  {
+    "roll": "19430G",
+    "name": "SCOIL AN TSEACHTAR LAOCH",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3927,
+    "lon": -6.2648
+  },
+  {
+    "roll": "19431I",
+    "name": "ST JOSEPHS JNR",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.4013,
+    "lon": -6.2706
+  },
+  {
+    "roll": "19438W",
+    "name": "SCOIL COLMCILLE SENIOR",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2547,
+    "lon": -6.1346
+  },
+  {
+    "roll": "19454U",
+    "name": "DARNDALE NS JUNIOR",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.4013,
+    "lon": -6.1935
+  },
+  {
+    "roll": "19472W",
+    "name": "ST MARKS JUNIOR MIXED",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2869,
+    "lon": -6.3868
+  },
+  {
+    "roll": "19479N",
+    "name": "RATHMULLAN N S",
+    "county": "Louth",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.711,
+    "lon": -6.3745
+  },
+  {
+    "roll": "19489Q",
+    "name": "S N Naomh Finnin",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3806,
+    "lon": -6.3121
+  },
+  {
+    "roll": "19490B",
+    "name": "SCOIL MHUIRE",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2794,
+    "lon": -6.2893
+  },
+  {
+    "roll": "19502F",
+    "name": "SCOIL AENGHUSA JUN NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2931,
+    "lon": -6.3454
+  },
+  {
+    "roll": "19509T",
+    "name": "SCOIL NANO NAGLE",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3262,
+    "lon": -6.4134
+  },
+  {
+    "roll": "19510E",
+    "name": "TALBOT SENIOR NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3261,
+    "lon": -6.4131
+  },
+  {
+    "roll": "19511G",
+    "name": "ST SAVIOURS NS",
+    "county": "Waterford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 52.24,
+    "lon": -7.1456
+  },
+  {
+    "roll": "19524P",
+    "name": "OUR LADY IMMAC SEN N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.4018,
+    "lon": -6.1934
+  },
+  {
+    "roll": "19536W",
+    "name": "HOLY FAMILY",
+    "county": "Kerry",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.2713,
+    "lon": -9.7125
+  },
+  {
+    "roll": "19543T",
+    "name": "S N an Croi Ro Naofa",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.2765,
+    "lon": -6.382
+  },
+  {
+    "roll": "19545A",
+    "name": "St. Patrick's Junior NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3989,
+    "lon": -6.377
+  },
+  {
+    "roll": "19546C",
+    "name": "ST OLIVER PLUNKETT N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3818,
+    "lon": -6.2998
+  },
+  {
+    "roll": "19559L",
+    "name": "CHRIOST RI",
+    "county": "Clare",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 52.8472,
+    "lon": -8.9918
+  },
+  {
+    "roll": "19569O",
+    "name": "NEILLSTOWN N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3369,
+    "lon": -6.4009
+  },
+  {
+    "roll": "19575J",
+    "name": "ST MARYS JUNIOR N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3434,
+    "lon": -6.3952
+  },
+  {
+    "roll": "19576L",
+    "name": "S N AENGHUSA",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2926,
+    "lon": -6.346
+  },
+  {
+    "roll": "19577N",
+    "name": "SCOIL IOSA",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2952,
+    "lon": -6.3406
+  },
+  {
+    "roll": "19582G",
+    "name": "TALLAGHT COMMUNITY NATIONAL SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.2825,
+    "lon": -6.3921
+  },
+  {
+    "roll": "19583I",
+    "name": "ST JOSEPHS SENIOR N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.4014,
+    "lon": -6.2719
+  },
+  {
+    "roll": "19601H",
+    "name": "ST PHILIP THE APOSTLE JUNIOR N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3899,
+    "lon": -6.4068
+  },
+  {
+    "roll": "19605P",
+    "name": "SCOIL NAIS MHUIRE SOIS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3975,
+    "lon": -6.401
+  },
+  {
+    "roll": "19613O",
+    "name": "SCOIL CNOC MHUIRE SIN",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.2758,
+    "lon": -6.3918
+  },
+  {
+    "roll": "19619D",
+    "name": "ST MALACHYS NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3824,
+    "lon": -6.2998
+  },
+  {
+    "roll": "19636D",
+    "name": "ST PATRICKS SENIOR SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3985,
+    "lon": -6.3765
+  },
+  {
+    "roll": "19641T",
+    "name": "SCOIL CHOLMCILLE JUNIOR NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2543,
+    "lon": -6.1347
+  },
+  {
+    "roll": "19642V",
+    "name": "ST PETER APOSTLE SEN NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3369,
+    "lon": -6.4021
+  },
+  {
+    "roll": "19643A",
+    "name": "ST PHILIPS SENIOR N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3897,
+    "lon": -6.4071
+  },
+  {
+    "roll": "19645E",
+    "name": "ST OLIVER PLUNKETTS NS",
+    "county": "Tipperary",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.3604,
+    "lon": -7.7165
+  },
+  {
+    "roll": "19647I",
+    "name": "ST MARYS SEN N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3429,
+    "lon": -6.3963
+  },
+  {
+    "roll": "19652B",
+    "name": "AN CHROI RO NAOFA SOIS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.2769,
+    "lon": -6.3823
+  },
+  {
+    "roll": "19661C",
+    "name": "ST GABRIELS NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.343,
+    "lon": -6.3473
+  },
+  {
+    "roll": "19662E",
+    "name": "ST MICHAELS NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3434,
+    "lon": -6.3481
+  },
+  {
+    "roll": "19663G",
+    "name": "ST RAPHAELS NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3432,
+    "lon": -6.3477
+  },
+  {
+    "roll": "19667O",
+    "name": "OUR LADY OF LOURDES N S",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 52.6472,
+    "lon": -8.6311
+  },
+  {
+    "roll": "19668Q",
+    "name": "ST FRANCIS SENIOR N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.4038,
+    "lon": -6.2059
+  },
+  {
+    "roll": "19669S",
+    "name": "LADY OF GOOD COUNSEL BOYS SENIOR NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3303,
+    "lon": -6.317
+  },
+  {
+    "roll": "19673J",
+    "name": "ST JOSEPHS N S",
+    "county": "Louth",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.9921,
+    "lon": -6.3873
+  },
+  {
+    "roll": "19678T",
+    "name": "ST PAULS SENIOR NS",
+    "county": "Louth",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.7107,
+    "lon": -6.3742
+  },
+  {
+    "roll": "19692N",
+    "name": "ST JOHN THE BAPTIST",
+    "county": "Tipperary",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.5099,
+    "lon": -7.8852
+  },
+  {
+    "roll": "19694R",
+    "name": "SCOIL MHUIRE SIN",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3979,
+    "lon": -6.3999
+  },
+  {
+    "roll": "19702N",
+    "name": "ST THOMAS JUNIOR N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.2788,
+    "lon": -6.4044
+  },
+  {
+    "roll": "19707A",
+    "name": "ST RONANS N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3233,
+    "lon": -6.4263
+  },
+  {
+    "roll": "19713S",
+    "name": "ARDEN BOYS NS",
+    "county": "Offaly",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2813,
+    "lon": -7.4959
+  },
+  {
+    "roll": "19714U",
+    "name": "Scoil Mhuire ar Chnoc hAoine",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 51.9052,
+    "lon": -8.5067
+  },
+  {
+    "roll": "19730S",
+    "name": "SCOIL OILIBHEIR",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.9216,
+    "lon": -8.4597
+  },
+  {
+    "roll": "19739N",
+    "name": "SCOIL MHUIRE COOLCOTTS",
+    "county": "Wexford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.3362,
+    "lon": -6.4841
+  },
+  {
+    "roll": "19743E",
+    "name": "ST BERNADETTES JUNIOR N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3496,
+    "lon": -6.3979
+  },
+  {
+    "roll": "19747M",
+    "name": "SCOIL BHRIDE NS",
+    "county": "Laois",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.0374,
+    "lon": -7.3145
+  },
+  {
+    "roll": "19753H",
+    "name": "St Emer's National School",
+    "county": "Longford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.7311,
+    "lon": -7.7802
+  },
+  {
+    "roll": "19764M",
+    "name": "OUR LADY OF WAYSIDE N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3313,
+    "lon": -6.3379
+  },
+  {
+    "roll": "19765O",
+    "name": "ST THOMAS SENIOR N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.2789,
+    "lon": -6.4032
+  },
+  {
+    "roll": "19775R",
+    "name": "SCOIL CNOC MHUIRE JUNIOR",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.2761,
+    "lon": -6.3932
+  },
+  {
+    "roll": "19782O",
+    "name": "ST BRIGIDS N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.2871,
+    "lon": -6.4043
+  },
+  {
+    "roll": "19785U",
+    "name": "ST BERNADETTES SENIOR N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3504,
+    "lon": -6.3973
+  },
+  {
+    "roll": "19795A",
+    "name": "TIRELLAN HEIGHTS N S",
+    "county": "Galway",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2898,
+    "lon": -9.0438
+  },
+  {
+    "roll": "19830W",
+    "name": "CORPUS CHRISTI N S",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 52.6815,
+    "lon": -8.6448
+  },
+  {
+    "roll": "19831B",
+    "name": "SCOIL CHAOIMHIN",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3513,
+    "lon": -6.2577
+  },
+  {
+    "roll": "19834H",
+    "name": "ST AIDANS NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.2864,
+    "lon": -6.4046
+  },
+  {
+    "roll": "19840C",
+    "name": "HOLY FAMILY SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2863,
+    "lon": -6.1538
+  },
+  {
+    "roll": "19850F",
+    "name": "LADYSWELL N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.406,
+    "lon": -6.392
+  },
+  {
+    "roll": "19865S",
+    "name": "DIVINE MERCY JUNIOR NATIONAL SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3406,
+    "lon": -6.4158
+  },
+  {
+    "roll": "19872P",
+    "name": "SCOIL CHAITLIN MAUDE",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.274,
+    "lon": -6.3986
+  },
+  {
+    "roll": "19892V",
+    "name": "GAELSCOIL DHUN DEALGAN",
+    "county": "Louth",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.9881,
+    "lon": -6.3818
+  },
+  {
+    "roll": "19896G",
+    "name": "Scoil Caitriona na mBraithre",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3362,
+    "lon": -6.2458
+  },
+  {
+    "roll": "19908K",
+    "name": "GAELSCOIL MHACHAN",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.8923,
+    "lon": -8.4033
+  },
+  {
+    "roll": "19909M",
+    "name": "GAELSCOIL PEIG SAYERS",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.9119,
+    "lon": -8.4781
+  },
+  {
+    "roll": "19910U",
+    "name": "SLIGO PROJECT SCHOOL",
+    "county": "Sligo",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 54.2699,
+    "lon": -8.4661
+  },
+  {
+    "roll": "19913D",
+    "name": "ST JOSEPHS NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3981,
+    "lon": -6.2032
+  },
+  {
+    "roll": "19920A",
+    "name": "ST JOHN OF GOD N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3897,
+    "lon": -6.2173
+  },
+  {
+    "roll": "19929S",
+    "name": "ST BRIGIDS SENIOR GIRLS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3863,
+    "lon": -6.3102
+  },
+  {
+    "roll": "19931F",
+    "name": "GAELSCOIL SHEOIRSE",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 52.6507,
+    "lon": -8.6138
+  },
+  {
+    "roll": "19933J",
+    "name": "SCOIL TREASA NAOFA",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3345,
+    "lon": -6.2794
+  },
+  {
+    "roll": "19935N",
+    "name": "SCOIL EOIN",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3869,
+    "lon": -6.1567
+  },
+  {
+    "roll": "19946S",
+    "name": "RUTLAND NATIONAL SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3534,
+    "lon": -6.2551
+  },
+  {
+    "roll": "19947U",
+    "name": "MOUNT SION CBS N S",
+    "county": "Waterford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.2561,
+    "lon": -7.1176
+  },
+  {
+    "roll": "19953P",
+    "name": "ST MARYS NS",
+    "county": "Waterford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.0876,
+    "lon": -7.6258
+  },
+  {
+    "roll": "19955T",
+    "name": "Presentation Primary School",
+    "county": "Waterford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.2547,
+    "lon": -7.1266
+  },
+  {
+    "roll": "19970P",
+    "name": "PORTLAW N.S.",
+    "county": "Waterford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.2904,
+    "lon": -7.3152
+  },
+  {
+    "roll": "19974A",
+    "name": "SCOIL EOIN NAOFA",
+    "county": "Sligo",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 54.2671,
+    "lon": -8.4768
+  },
+  {
+    "roll": "19979K",
+    "name": "ST KEVINS N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2765,
+    "lon": -6.1383
+  },
+  {
+    "roll": "19980S",
+    "name": "ST ATTRACTAS N S",
+    "county": "Roscommon",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.8996,
+    "lon": -8.5898
+  },
+  {
+    "roll": "19981U",
+    "name": "ST MARYS N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3642,
+    "lon": -6.2383
+  },
+  {
+    "roll": "19985F",
+    "name": "OUR LADY OF MERCY N S",
+    "county": "Sligo",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 54.2684,
+    "lon": -8.4702
+  },
+  {
+    "roll": "19999Q",
+    "name": "GAELSCOIL UI CHOIMIN",
+    "county": "Clare",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.6402,
+    "lon": -9.4862
+  },
+  {
+    "roll": "20003R",
+    "name": "ST AIDANS PARISH SCHOOL",
+    "county": "Wexford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.5045,
+    "lon": -6.5725
+  },
+  {
+    "roll": "20015B",
+    "name": "GAELSCOIL BHAILE MUNNA",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3983,
+    "lon": -6.2561
+  },
+  {
+    "roll": "20018H",
+    "name": "Presentation Primary School",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.6593,
+    "lon": -8.6223
+  },
+  {
+    "roll": "20027I",
+    "name": "GAELSCOIL THIOBRAID ARANN",
+    "county": "Tipperary",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.4717,
+    "lon": -8.1497
+  },
+  {
+    "roll": "20029M",
+    "name": "ST BRIGIDS INFANT N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3862,
+    "lon": -6.3084
+  },
+  {
+    "roll": "20035H",
+    "name": "ST GABRIELS N S",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3539,
+    "lon": -6.2907
+  },
+  {
+    "roll": "20036J",
+    "name": "NORTH PRESENTATION PRIMARY SCHOOL",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.9055,
+    "lon": -8.4761
+  },
+  {
+    "roll": "20038N",
+    "name": "SCOIL AISEIRI CHRIOST",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 51.9119,
+    "lon": -8.4841
+  },
+  {
+    "roll": "20041C",
+    "name": "CONVENT OF MERCY NATIONAL SCHOOL",
+    "county": "Clare",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.64,
+    "lon": -9.4872
+  },
+  {
+    "roll": "20042E",
+    "name": "Scoil an Chroi Naofa",
+    "county": "Galway",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3316,
+    "lon": -8.2271
+  },
+  {
+    "roll": "20047O",
+    "name": "GAELSCOIL BHARRA",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3649,
+    "lon": -6.2892
+  },
+  {
+    "roll": "20064O",
+    "name": "OUR LADY OF CONSOLATION NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3744,
+    "lon": -6.2169
+  },
+  {
+    "roll": "20073P",
+    "name": "ST MARYS NS",
+    "county": "Westmeath",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.4255,
+    "lon": -7.9334
+  },
+  {
+    "roll": "20083S",
+    "name": "GAELSCOIL AN LONGFOIRT",
+    "county": "Longford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.7154,
+    "lon": -7.8006
+  },
+  {
+    "roll": "20084U",
+    "name": "Gaelscoil na gCeithre Maol",
+    "county": "Mayo",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 54.1161,
+    "lon": -9.1563
+  },
+  {
+    "roll": "20086B",
+    "name": "Ennis Educate Together NS",
+    "county": "Clare",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.8592,
+    "lon": -8.9831
+  },
+  {
+    "roll": "20092T",
+    "name": "ST ULTANS NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3368,
+    "lon": -6.3739
+  },
+  {
+    "roll": "20101R",
+    "name": "The Sacred Heart Primary NS",
+    "county": "Longford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.7802,
+    "lon": -7.4909
+  },
+  {
+    "roll": "20104A",
+    "name": "ST AUDOENS NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3443,
+    "lon": -6.2744
+  },
+  {
+    "roll": "20139T",
+    "name": "INCHICORE NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3414,
+    "lon": -6.3201
+  },
+  {
+    "roll": "20140E",
+    "name": "SCOIL MHUIRE FATIMA BOYS SENIOR",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 51.9077,
+    "lon": -8.4812
+  },
+  {
+    "roll": "20142I",
+    "name": "SCOIL IOSA",
+    "county": "Mayo",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.7594,
+    "lon": -8.7626
+  },
+  {
+    "roll": "20155R",
+    "name": "ST JOHN THE BAPTIST BOYS SCHOOL",
+    "county": "Tipperary",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.5103,
+    "lon": -7.8852
+  },
+  {
+    "roll": "20163Q",
+    "name": "S.N EOIN BAISTE",
+    "county": "Louth",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 54.0185,
+    "lon": -6.4263
+  },
+  {
+    "roll": "20173T",
+    "name": "ST ANNES PRIMARY SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.2907,
+    "lon": -6.392
+  },
+  {
+    "roll": "20180Q",
+    "name": "SCOIL NAOMH EOIN",
+    "county": "Meath",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.6692,
+    "lon": -6.6952
+  },
+  {
+    "roll": "20188J",
+    "name": "Mullingar Educate Together NS",
+    "county": "Westmeath",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.5257,
+    "lon": -7.3643
+  },
+  {
+    "roll": "20193C",
+    "name": "SCOIL MOCHEALLÓG",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.4018,
+    "lon": -8.5804
+  },
+  {
+    "roll": "20202A",
+    "name": "Balbriggan Educate Together NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.6114,
+    "lon": -6.2067
+  },
+  {
+    "roll": "20208M",
+    "name": "St Coen's National School",
+    "county": "Wicklow",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.9882,
+    "lon": -6.0765
+  },
+  {
+    "roll": "20218P",
+    "name": "St Columbanus National School",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2471,
+    "lon": -6.127
+  },
+  {
+    "roll": "20219R",
+    "name": "ST PAULS B N S",
+    "county": "Waterford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.2499,
+    "lon": -7.1338
+  },
+  {
+    "roll": "20220C",
+    "name": "GAELSCOIL UI EARCAIN",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3874,
+    "lon": -6.2899
+  },
+  {
+    "roll": "20275E",
+    "name": "Scoil Íosa",
+    "county": "Mayo",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 54.1162,
+    "lon": -9.1641
+  },
+  {
+    "roll": "20277I",
+    "name": "St Michaels National School",
+    "county": "Cavan",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 54.0742,
+    "lon": -7.0746
+  },
+  {
+    "roll": "20281W",
+    "name": "St Benedicts and St Marys National School",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3886,
+    "lon": -6.1643
+  },
+  {
+    "roll": "20282B",
+    "name": "Bracken Educate Together NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.6008,
+    "lon": -6.1782
+  },
+  {
+    "roll": "20302E",
+    "name": "Thornleigh Educate Together National School",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.4723,
+    "lon": -6.2337
+  },
+  {
+    "roll": "20355C",
+    "name": "Holy Trinity National School",
+    "county": "Tipperary",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.4689,
+    "lon": -7.6988
+  },
+  {
+    "roll": "20389T",
+    "name": "Scoil Maria Assumpta",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.8835,
+    "lon": -8.4801
+  },
+  {
+    "roll": "20397S",
+    "name": "St Louise de Marillac Primary School",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3482,
+    "lon": -6.3596
+  },
+  {
+    "roll": "20405O",
+    "name": "St Mary's National School",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 52.6696,
+    "lon": -8.623
+  },
+  {
+    "roll": "20422O",
+    "name": "Scoil Aoife CNS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.2848,
+    "lon": -6.418
+  },
+  {
+    "roll": "20429F",
+    "name": "ST. JAMES'S PRIMARY SCHOOL",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3404,
+    "lon": -6.2902
+  },
+  {
+    "roll": "20436C",
+    "name": "Paradise Place ETNS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3548,
+    "lon": -6.2673
+  },
+  {
+    "roll": "20458M",
+    "name": "New Ross Educate Together National School",
+    "county": "Wexford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.4049,
+    "lon": -6.9355
+  },
+  {
+    "roll": "20459O",
+    "name": "Le Chéile National School",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 52.6499,
+    "lon": -8.614
+  },
+  {
+    "roll": "20460W",
+    "name": "Thomond Primary School",
+    "county": "Limerick",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 52.6775,
+    "lon": -8.6419
+  },
+  {
+    "roll": "20463F",
+    "name": "Holy Spirit Junior Primary School",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3089,
+    "lon": -6.3284
+  },
+  {
+    "roll": "20464H",
+    "name": "Holy Spirit Senior Primary School",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3086,
+    "lon": -6.3293
+  },
+  {
+    "roll": "20468P",
+    "name": "St Dominic's National School",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.2859,
+    "lon": -6.3574
+  },
+  {
+    "roll": "20481H",
+    "name": "Bunscoil Nic Amhlaidh",
+    "county": "Wexford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.4018,
+    "lon": -6.9294
+  },
+  {
+    "roll": "20482J",
+    "name": "Bunscoil Ris",
+    "county": "Wexford",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 52.4016,
+    "lon": -6.9306
+  },
+  {
+    "roll": "20488V",
+    "name": "Scoil Úna Naofa",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3201,
+    "lon": -6.3069
+  },
+  {
+    "roll": "20497W",
+    "name": "Scoil Mhuire agus Eoin",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.9129,
+    "lon": -8.4242
+  },
+  {
+    "roll": "20502M",
+    "name": "Scoil Sinead NS",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.3841,
+    "lon": -6.318
+  },
+  {
+    "roll": "20507W",
+    "name": "St Laurence O'Toole's National School",
+    "county": "Dublin",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.3511,
+    "lon": -6.2425
+  },
+  {
+    "roll": "20547L",
+    "name": "Trinity Primary School",
+    "county": "Galway",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.5141,
+    "lon": -8.8497
+  },
+  {
+    "roll": "20553G",
+    "name": "STRAWBERRY HILL NATIONAL SCHOOL",
+    "county": "Cork",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 51.9272,
+    "lon": -8.5965
+  },
+  {
+    "roll": "20554I",
+    "name": "Radharc na Mara National School",
+    "county": "Galway",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": true,
+    "lat": 53.2817,
+    "lon": -9.0132
+  },
+  {
+    "roll": "20558Q",
+    "name": "St. Catherine of Sienna",
+    "county": "Kildare",
+    "level": "Primary (Urban Band 1)",
+    "deis_plus": false,
+    "lat": 53.1479,
+    "lon": -6.8278
+  },
+  {
+    "roll": "60262T",
+    "name": "St Laurence College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.2509,
+    "lon": -6.1384
+  },
+  {
+    "roll": "60291D",
+    "name": "Árdscoil La Salle",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.389,
+    "lon": -6.1697
+  },
+  {
+    "roll": "60343T",
+    "name": "St Joseph's Secondary School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.5199,
+    "lon": -6.0909
+  },
+  {
+    "roll": "60390F",
+    "name": "St Josephs C.B.S.",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3639,
+    "lon": -6.2337
+  },
+  {
+    "roll": "60400F",
+    "name": "St Vincents C.B.S. Glasnevin",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3683,
+    "lon": -6.275
+  },
+  {
+    "roll": "60410I",
+    "name": "C.B.S. James Street",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.3404,
+    "lon": -6.2894
+  },
+  {
+    "roll": "60430O",
+    "name": "St Pauls C.B.S.",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3506,
+    "lon": -6.2757
+  },
+  {
+    "roll": "60440R",
+    "name": "O'Connell School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.3582,
+    "lon": -6.2508
+  },
+  {
+    "roll": "60450U",
+    "name": "Coláiste Mhuire",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.366,
+    "lon": -6.3024
+  },
+  {
+    "roll": "60470D",
+    "name": "Christian Brothers, Synge St.",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3335,
+    "lon": -6.2682
+  },
+  {
+    "roll": "60471F",
+    "name": "St. David's College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.381,
+    "lon": -6.2176
+  },
+  {
+    "roll": "60480G",
+    "name": "Meanscoil Iognáid Rís",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3242,
+    "lon": -6.3337
+  },
+  {
+    "roll": "60490J",
+    "name": "C.B.S. Westland Row",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3428,
+    "lon": -6.2491
+  },
+  {
+    "roll": "60500J",
+    "name": "Marian College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3331,
+    "lon": -6.2268
+  },
+  {
+    "roll": "60511O",
+    "name": "Beneavin De La Salle College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3892,
+    "lon": -6.2866
+  },
+  {
+    "roll": "60550B",
+    "name": "Chanel College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.388,
+    "lon": -6.204
+  },
+  {
+    "roll": "60581M",
+    "name": "St Kevins College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3854,
+    "lon": -6.2774
+  },
+  {
+    "roll": "60700R",
+    "name": "Scoil Chaitriona",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3746,
+    "lon": -6.2623
+  },
+  {
+    "roll": "60741I",
+    "name": "St Michaels Secondary School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.3872,
+    "lon": -6.3016
+  },
+  {
+    "roll": "60770P",
+    "name": "St Mary's Secondary School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3759,
+    "lon": -6.2726
+  },
+  {
+    "roll": "60791A",
+    "name": "St Marys Secondary School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.379,
+    "lon": -6.2021
+  },
+  {
+    "roll": "60792C",
+    "name": "Presentation College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.336,
+    "lon": -6.2778
+  },
+  {
+    "roll": "60800V",
+    "name": "Loreto College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3298,
+    "lon": -6.2977
+  },
+  {
+    "roll": "60841M",
+    "name": "Rosary College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3187,
+    "lon": -6.3075
+  },
+  {
+    "roll": "60843Q",
+    "name": "St Josephs Secondary School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3526,
+    "lon": -6.2817
+  },
+  {
+    "roll": "60851P",
+    "name": "Assumption Secondary School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3222,
+    "lon": -6.3316
+  },
+  {
+    "roll": "60853T",
+    "name": "Mount Carmel Secondary School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.352,
+    "lon": -6.2683
+  },
+  {
+    "roll": "60870T",
+    "name": "Our Lady Of Mercy College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3867,
+    "lon": -6.2307
+  },
+  {
+    "roll": "60871V",
+    "name": "Mercy College Coolock",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.386,
+    "lon": -6.1983
+  },
+  {
+    "roll": "60872A",
+    "name": "Mercy Secondary School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3368,
+    "lon": -6.322
+  },
+  {
+    "roll": "60902G",
+    "name": "St Pauls Secondary School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3079,
+    "lon": -6.332
+  },
+  {
+    "roll": "60991I",
+    "name": "Our Lady Of Mercy Secondary School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.331,
+    "lon": -6.3192
+  },
+  {
+    "roll": "61120E",
+    "name": "St Mary's Academy CBS",
+    "county": "Carlow",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.8412,
+    "lon": -6.9234
+  },
+  {
+    "roll": "61702D",
+    "name": "St Pauls Secondary School",
+    "county": "Kildare",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.1352,
+    "lon": -7.0527
+  },
+  {
+    "roll": "61790D",
+    "name": "Woodbrook College",
+    "county": "Wicklow",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.2155,
+    "lon": -6.1208
+  },
+  {
+    "roll": "62530F",
+    "name": "North Monastery Secondary School",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 51.908,
+    "lon": -8.4806
+  },
+  {
+    "roll": "62531H",
+    "name": "Gaelcholáiste Mhuire",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 51.9092,
+    "lon": -8.4807
+  },
+  {
+    "roll": "62540I",
+    "name": "Coláiste Éamann Rís",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 51.89,
+    "lon": -8.4738
+  },
+  {
+    "roll": "62590A",
+    "name": "St Vincent's Secondary School",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 51.9066,
+    "lon": -8.4784
+  },
+  {
+    "roll": "62621I",
+    "name": "Nano Nagle College",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 51.912,
+    "lon": -8.4856
+  },
+  {
+    "roll": "62650P",
+    "name": "Ursuline College Blackrock",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 51.8957,
+    "lon": -8.4161
+  },
+  {
+    "roll": "62693K",
+    "name": "Presentation Secondary School",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 51.8839,
+    "lon": -8.4784
+  },
+  {
+    "roll": "62730N",
+    "name": "St Patricks College",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 51.9083,
+    "lon": -8.455
+  },
+  {
+    "roll": "62770C",
+    "name": "Scoil Mhuire Secondary School",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 55.1313,
+    "lon": -7.4581
+  },
+  {
+    "roll": "62981P",
+    "name": "Coláiste Einde",
+    "county": "Galway",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.2657,
+    "lon": -9.0897
+  },
+  {
+    "roll": "63570W",
+    "name": "Coláiste Bríde",
+    "county": "Wexford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.5028,
+    "lon": -6.5592
+  },
+  {
+    "roll": "63600F",
+    "name": "Christian Brothers Secondary School",
+    "county": "Wexford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.3985,
+    "lon": -6.941
+  },
+  {
+    "roll": "63750B",
+    "name": "St. Mel's College",
+    "county": "Longford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.729,
+    "lon": -7.7938
+  },
+  {
+    "roll": "63760E",
+    "name": "Meán Scoil Muire",
+    "county": "Longford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.7256,
+    "lon": -7.7961
+  },
+  {
+    "roll": "63910U",
+    "name": "St Louis Secondary School",
+    "county": "Louth",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.017,
+    "lon": -6.4261
+  },
+  {
+    "roll": "64200R",
+    "name": "Colaiste Mhichil",
+    "county": "Limerick",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.6592,
+    "lon": -8.6213
+  },
+  {
+    "roll": "64220A",
+    "name": "St Clements College",
+    "county": "Limerick",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.6559,
+    "lon": -8.6383
+  },
+  {
+    "roll": "64250J",
+    "name": "Coláiste Nano Nagle",
+    "county": "Limerick",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.6602,
+    "lon": -8.6222
+  },
+  {
+    "roll": "64290V",
+    "name": "Ardscoil Mhuire",
+    "county": "Limerick",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.67,
+    "lon": -8.6145
+  },
+  {
+    "roll": "64570E",
+    "name": "Our Lady's Secondary School",
+    "county": "Mayo",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.2137,
+    "lon": -9.9837
+  },
+  {
+    "roll": "64690O",
+    "name": "Scoil Muire Agus Padraig",
+    "county": "Mayo",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.9421,
+    "lon": -8.9528
+  },
+  {
+    "roll": "64930I",
+    "name": "C.B.S. Mount Sion, Waterford",
+    "county": "Waterford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.2561,
+    "lon": -7.1169
+  },
+  {
+    "roll": "64970U",
+    "name": "Presentation Secondary School",
+    "county": "Waterford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.2525,
+    "lon": -7.1272
+  },
+  {
+    "roll": "64971W",
+    "name": "Our Lady of Mercy Secondary School",
+    "county": "Waterford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.2602,
+    "lon": -7.1254
+  },
+  {
+    "roll": "65240L",
+    "name": "Presentation Secondary School",
+    "county": "Tipperary",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.5894,
+    "lon": -7.5654
+  },
+  {
+    "roll": "65280A",
+    "name": "Scoil Mhuire",
+    "county": "Tipperary",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.3505,
+    "lon": -7.4014
+  },
+  {
+    "roll": "65350S",
+    "name": "Patrician Presentation",
+    "county": "Tipperary",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.4682,
+    "lon": -7.6983
+  },
+  {
+    "roll": "68067P",
+    "name": "St Nathy's College",
+    "county": "Roscommon",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.9035,
+    "lon": -8.5807
+  },
+  {
+    "roll": "68181N",
+    "name": "New Cross College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3921,
+    "lon": -6.3228
+  },
+  {
+    "roll": "68345R",
+    "name": "Wicklow Educate Together Secondary School",
+    "county": "Wicklow",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.9826,
+    "lon": -6.0488
+  },
+  {
+    "roll": "68386I",
+    "name": "Gorey Educate Together Secondary School",
+    "county": "Wexford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.6823,
+    "lon": -6.3011
+  },
+  {
+    "roll": "68445V",
+    "name": "St. Seton's Secondary School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.3448,
+    "lon": -6.3547
+  },
+  {
+    "roll": "70010V",
+    "name": "Balbriggan Community College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.6112,
+    "lon": -6.1882
+  },
+  {
+    "roll": "70020B",
+    "name": "Grange Community College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.4005,
+    "lon": -6.1571
+  },
+  {
+    "roll": "70021D",
+    "name": "Coláiste de hÍde",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.3013,
+    "lon": -6.3493
+  },
+  {
+    "roll": "70040H",
+    "name": "Deansrath Community College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3241,
+    "lon": -6.4204
+  },
+  {
+    "roll": "70041J",
+    "name": "Collinstown Park Community College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.3413,
+    "lon": -6.3961
+  },
+  {
+    "roll": "70042L",
+    "name": "St. Kevin's Community College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.3529,
+    "lon": -6.4054
+  },
+  {
+    "roll": "70081V",
+    "name": "Rath Dara Community College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.4019,
+    "lon": -6.3793
+  },
+  {
+    "roll": "70120F",
+    "name": "St Finians Community College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.4652,
+    "lon": -6.2246
+  },
+  {
+    "roll": "70130I",
+    "name": "Greenhills College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3072,
+    "lon": -6.3351
+  },
+  {
+    "roll": "70141N",
+    "name": "Mount Seskin Community College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.2788,
+    "lon": -6.4102
+  },
+  {
+    "roll": "70150O",
+    "name": "Cabra Community College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3688,
+    "lon": -6.2943
+  },
+  {
+    "roll": "70160R",
+    "name": "Clogher Road Community College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3273,
+    "lon": -6.2946
+  },
+  {
+    "roll": "70180A",
+    "name": "Coláiste Eoin",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.388,
+    "lon": -6.3094
+  },
+  {
+    "roll": "70200D",
+    "name": "Ringsend College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3438,
+    "lon": -6.224
+  },
+  {
+    "roll": "70240P",
+    "name": "Kylemore College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.3451,
+    "lon": -6.3517
+  },
+  {
+    "roll": "70250S",
+    "name": "Marino College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3644,
+    "lon": -6.2316
+  },
+  {
+    "roll": "70321P",
+    "name": "Ellenfield Community College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.384,
+    "lon": -6.2405
+  },
+  {
+    "roll": "70330Q",
+    "name": "Coolock Community College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.3968,
+    "lon": -6.2131
+  },
+  {
+    "roll": "70360C",
+    "name": "St. Mogue's College",
+    "county": "Cavan",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.1223,
+    "lon": -7.678
+  },
+  {
+    "roll": "70380I",
+    "name": "Breifne College",
+    "county": "Cavan",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.0096,
+    "lon": -7.3462
+  },
+  {
+    "roll": "70420R",
+    "name": "Tyndall College",
+    "county": "Carlow",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.8187,
+    "lon": -6.9437
+  },
+  {
+    "roll": "70430U",
+    "name": "Coláiste Aindriú",
+    "county": "Carlow",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.7021,
+    "lon": -6.9507
+  },
+  {
+    "roll": "70450D",
+    "name": "Killarney Community College",
+    "county": "Kerry",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.0624,
+    "lon": -9.5192
+  },
+  {
+    "roll": "70460G",
+    "name": "Community College Killorglin",
+    "county": "Kerry",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.0999,
+    "lon": -9.7841
+  },
+  {
+    "roll": "70500P",
+    "name": "Coláiste na Ríochta",
+    "county": "Kerry",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.4484,
+    "lon": -9.4791
+  },
+  {
+    "roll": "70540E",
+    "name": "Causeway Comprehensive School",
+    "county": "Kerry",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.4119,
+    "lon": -9.7361
+  },
+  {
+    "roll": "70550H",
+    "name": "Coláiste Gleann Lí Post Primary School",
+    "county": "Kerry",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.2725,
+    "lon": -9.6862
+  },
+  {
+    "roll": "70590T",
+    "name": "Duiske College",
+    "county": "Kilkenny",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.5399,
+    "lon": -6.9574
+  },
+  {
+    "roll": "70600T",
+    "name": "Coláiste Mhuire",
+    "county": "Kilkenny",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.7444,
+    "lon": -7.5594
+  },
+  {
+    "roll": "70610W",
+    "name": "City Vocational School",
+    "county": "Kilkenny",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.6478,
+    "lon": -7.2545
+  },
+  {
+    "roll": "70620C",
+    "name": "Coláiste Cois Siúire",
+    "county": "Kilkenny",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.2903,
+    "lon": -7.2467
+  },
+  {
+    "roll": "70640I",
+    "name": "Grennan College",
+    "county": "Kilkenny",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.5283,
+    "lon": -7.1425
+  },
+  {
+    "roll": "70650L",
+    "name": "Athy Community College",
+    "county": "Kildare",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.0016,
+    "lon": -6.9864
+  },
+  {
+    "roll": "70660O",
+    "name": "Curragh Community College",
+    "county": "Kildare",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.1476,
+    "lon": -6.8338
+  },
+  {
+    "roll": "70680U",
+    "name": "St Conleth's Community College",
+    "county": "Kildare",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.1825,
+    "lon": -6.8008
+  },
+  {
+    "roll": "70710D",
+    "name": "Piper's Hill College",
+    "county": "Kildare",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.1953,
+    "lon": -6.6696
+  },
+  {
+    "roll": "70720G",
+    "name": "St Farnan's Post Primary School",
+    "county": "Kildare",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.2868,
+    "lon": -6.7514
+  },
+  {
+    "roll": "70730J",
+    "name": "Ardscoil Rath Iomgháin",
+    "county": "Kildare",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.2181,
+    "lon": -6.9944
+  },
+  {
+    "roll": "70740M",
+    "name": "Glenart College",
+    "county": "Wicklow",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.7964,
+    "lon": -6.1745
+  },
+  {
+    "roll": "70800E",
+    "name": "St Kevin's Community College",
+    "county": "Wicklow",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.0542,
+    "lon": -6.6969
+  },
+  {
+    "roll": "70810H",
+    "name": "Avondale Community College",
+    "county": "Wicklow",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.9345,
+    "lon": -6.2361
+  },
+  {
+    "roll": "70830N",
+    "name": "Ennis Community College",
+    "county": "Clare",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.8472,
+    "lon": -8.9877
+  },
+  {
+    "roll": "70880F",
+    "name": "St Joseph's Community College",
+    "county": "Clare",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.6746,
+    "lon": -9.6503
+  },
+  {
+    "roll": "70910L",
+    "name": "St. Brogan's College",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 51.7537,
+    "lon": -8.738
+  },
+  {
+    "roll": "70970G",
+    "name": "Carrignafoy Community College",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 51.8551,
+    "lon": -8.2866
+  },
+  {
+    "roll": "70990M",
+    "name": "Coláiste an Chraoibhín",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.1352,
+    "lon": -8.2853
+  },
+  {
+    "roll": "71020G",
+    "name": "Davis College",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.125,
+    "lon": -8.6414
+  },
+  {
+    "roll": "71030J",
+    "name": "McEgan College",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 51.905,
+    "lon": -8.9616
+  },
+  {
+    "roll": "71040M",
+    "name": "Coláiste Fionnchua",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.2649,
+    "lon": -8.2624
+  },
+  {
+    "roll": "71050P",
+    "name": "St Colman's Community College",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 51.9103,
+    "lon": -8.1675
+  },
+  {
+    "roll": "71101G",
+    "name": "St Aidan's Community College",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 51.9211,
+    "lon": -8.4625
+  },
+  {
+    "roll": "71110H",
+    "name": "Nagle Community College",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 51.8913,
+    "lon": -8.403
+  },
+  {
+    "roll": "71123Q",
+    "name": "Terence Mac Swiney Community College",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 51.9041,
+    "lon": -8.5039
+  },
+  {
+    "roll": "71124S",
+    "name": "Coláiste Daibhéid",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 51.8937,
+    "lon": -8.4668
+  },
+  {
+    "roll": "71140Q",
+    "name": "Crana College",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 55.135,
+    "lon": -7.4577
+  },
+  {
+    "roll": "71150T",
+    "name": "Coláiste na Carraige",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.6553,
+    "lon": -8.6331
+  },
+  {
+    "roll": "71200I",
+    "name": "Errigal College",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.9631,
+    "lon": -7.7336
+  },
+  {
+    "roll": "71220O",
+    "name": "Mulroy College",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 55.0927,
+    "lon": -7.7043
+  },
+  {
+    "roll": "71230R",
+    "name": "Deele College",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.8739,
+    "lon": -7.6033
+  },
+  {
+    "roll": "71240U",
+    "name": "Finn Valley College",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.8072,
+    "lon": -7.7754
+  },
+  {
+    "roll": "71241W",
+    "name": "St. Catherine's Vocational School",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.6392,
+    "lon": -8.4374
+  },
+  {
+    "roll": "71242B",
+    "name": "Gairm Scoil Chú Uladh",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.8662,
+    "lon": -8.0445
+  },
+  {
+    "roll": "71244F",
+    "name": "Gairmscoil Mhic Diarmada",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.9852,
+    "lon": -8.493
+  },
+  {
+    "roll": "71250A",
+    "name": "Colaiste Cholmcille",
+    "county": "Galway",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.2445,
+    "lon": -9.3904
+  },
+  {
+    "roll": "71380N",
+    "name": "Coláiste Na bPiarsach",
+    "county": "Galway",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3868,
+    "lon": -9.6105
+  },
+  {
+    "roll": "71390Q",
+    "name": "Archbishop McHale College",
+    "county": "Galway",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.5105,
+    "lon": -8.8453
+  },
+  {
+    "roll": "71400Q",
+    "name": "Galway Community College",
+    "county": "Galway",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.2833,
+    "lon": -9.0334
+  },
+  {
+    "roll": "71420W",
+    "name": "Castlepollard Community College",
+    "county": "Westmeath",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.6746,
+    "lon": -7.3051
+  },
+  {
+    "roll": "71430C",
+    "name": "Columba College",
+    "county": "Westmeath",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.5165,
+    "lon": -7.1399
+  },
+  {
+    "roll": "71450I",
+    "name": "Mullingar Community College",
+    "county": "Westmeath",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.5242,
+    "lon": -7.3345
+  },
+  {
+    "roll": "71510A",
+    "name": "Portlaoise College",
+    "county": "Laois",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.0356,
+    "lon": -7.3133
+  },
+  {
+    "roll": "71600B",
+    "name": "Coláiste Abbáin",
+    "county": "Wexford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.3927,
+    "lon": -6.7189
+  },
+  {
+    "roll": "71610E",
+    "name": "Bridgetown College",
+    "county": "Wexford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.2285,
+    "lon": -6.5498
+  },
+  {
+    "roll": "71620H",
+    "name": "Bunclody Community College",
+    "county": "Wexford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.6531,
+    "lon": -6.6516
+  },
+  {
+    "roll": "71630K",
+    "name": "Enniscorthy Community College",
+    "county": "Wexford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.5098,
+    "lon": -6.5853
+  },
+  {
+    "roll": "71650Q",
+    "name": "Coláiste an Átha",
+    "county": "Wexford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.5117,
+    "lon": -6.2865
+  },
+  {
+    "roll": "71660T",
+    "name": "Kennedy College",
+    "county": "Wexford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.391,
+    "lon": -6.9329
+  },
+  {
+    "roll": "71680C",
+    "name": "Selskar College (Coláiste Sheilscire)",
+    "county": "Wexford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.3413,
+    "lon": -6.4673
+  },
+  {
+    "roll": "71690F",
+    "name": "Ballymahon Vocational School",
+    "county": "Longford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.5684,
+    "lon": -7.7718
+  },
+  {
+    "roll": "71710I",
+    "name": "Ardscoil Phadraig",
+    "county": "Longford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.7768,
+    "lon": -7.5048
+  },
+  {
+    "roll": "71720L",
+    "name": "Lanesboro Community College",
+    "county": "Longford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.6692,
+    "lon": -7.9833
+  },
+  {
+    "roll": "71730O",
+    "name": "Templemichael College",
+    "county": "Longford",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.7317,
+    "lon": -7.7863
+  },
+  {
+    "roll": "71750U",
+    "name": "Bush Post Primary School",
+    "county": "Louth",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.9986,
+    "lon": -6.189
+  },
+  {
+    "roll": "71761C",
+    "name": "St Oliver's Community College",
+    "county": "Louth",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.7137,
+    "lon": -6.3788
+  },
+  {
+    "roll": "71770D",
+    "name": "Ó Fiaich College",
+    "county": "Louth",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.9863,
+    "lon": -6.3924
+  },
+  {
+    "roll": "71780G",
+    "name": "Scoil Ui Mhuiri",
+    "county": "Louth",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.8265,
+    "lon": -6.383
+  },
+  {
+    "roll": "71790J",
+    "name": "Desmond College",
+    "county": "Limerick",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.4557,
+    "lon": -9.0521
+  },
+  {
+    "roll": "71840V",
+    "name": "Colaiste Chiarain",
+    "county": "Limerick",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.5292,
+    "lon": -8.7127
+  },
+  {
+    "roll": "71970L",
+    "name": "Coláiste Clavin",
+    "county": "Meath",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.4525,
+    "lon": -6.9174
+  },
+  {
+    "roll": "71980O",
+    "name": "O'Carolan College",
+    "county": "Meath",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.8173,
+    "lon": -6.7419
+  },
+  {
+    "roll": "72010I",
+    "name": "Beaufort College",
+    "county": "Meath",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.6439,
+    "lon": -6.6834
+  },
+  {
+    "roll": "72020L",
+    "name": "Moyne College",
+    "county": "Mayo",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.113,
+    "lon": -9.1478
+  },
+  {
+    "roll": "72050U",
+    "name": "St. Brendan's College",
+    "county": "Mayo",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.2149,
+    "lon": -9.979
+  },
+  {
+    "roll": "72100J",
+    "name": "St. Tiernan's College",
+    "county": "Mayo",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.0968,
+    "lon": -9.3154
+  },
+  {
+    "roll": "72130S",
+    "name": "St. Patrick's College",
+    "county": "Mayo",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.2294,
+    "lon": -9.2879
+  },
+  {
+    "roll": "72140V",
+    "name": "Colaiste Chomain",
+    "county": "Mayo",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.2861,
+    "lon": -9.8027
+  },
+  {
+    "roll": "72171J",
+    "name": "Largy College",
+    "county": "Monaghan",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.1796,
+    "lon": -7.2253
+  },
+  {
+    "roll": "72180K",
+    "name": "Inver College",
+    "county": "Monaghan",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.9836,
+    "lon": -6.7161
+  },
+  {
+    "roll": "72190N",
+    "name": "Castleblayney College",
+    "county": "Monaghan",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.1146,
+    "lon": -6.7325
+  },
+  {
+    "roll": "72210Q",
+    "name": "Beech Hill College",
+    "county": "Monaghan",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.2445,
+    "lon": -6.9633
+  },
+  {
+    "roll": "72220T",
+    "name": "Dungarvan College-Coláiste Dhún Garbhán",
+    "county": "Waterford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.0872,
+    "lon": -7.6279
+  },
+  {
+    "roll": "72241E",
+    "name": "St Paul's Community College",
+    "county": "Waterford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.2518,
+    "lon": -7.1377
+  },
+  {
+    "roll": "72290R",
+    "name": "Roscommon Community College",
+    "county": "Roscommon",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.6253,
+    "lon": -8.1999
+  },
+  {
+    "roll": "72300R",
+    "name": "Corran College",
+    "county": "Sligo",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.0912,
+    "lon": -8.5153
+  },
+  {
+    "roll": "72320A",
+    "name": "Coláiste Iascaigh",
+    "county": "Sligo",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.2859,
+    "lon": -8.9562
+  },
+  {
+    "roll": "72360M",
+    "name": "Ballinode College",
+    "county": "Sligo",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.2791,
+    "lon": -8.4592
+  },
+  {
+    "roll": "72400V",
+    "name": "Comeragh College",
+    "county": "Tipperary",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.3525,
+    "lon": -7.388
+  },
+  {
+    "roll": "72420E",
+    "name": "Central Technical Institute, Clonmel",
+    "county": "Tipperary",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.3537,
+    "lon": -7.6959
+  },
+  {
+    "roll": "72430H",
+    "name": "Scoil Ruain",
+    "county": "Tipperary",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.572,
+    "lon": -7.677
+  },
+  {
+    "roll": "72450N",
+    "name": "Newport College",
+    "county": "Tipperary",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.7149,
+    "lon": -8.4065
+  },
+  {
+    "roll": "72480W",
+    "name": "St. Ailbe's School",
+    "county": "Tipperary",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.4783,
+    "lon": -8.1561
+  },
+  {
+    "roll": "72490C",
+    "name": "Coláiste Mhuire Co-Ed",
+    "county": "Tipperary",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.6841,
+    "lon": -7.826
+  },
+  {
+    "roll": "72530L",
+    "name": "Ardscoil Chiaráin Naofa",
+    "county": "Offaly",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3406,
+    "lon": -7.6124
+  },
+  {
+    "roll": "72540O",
+    "name": "Oaklands Community College",
+    "county": "Offaly",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3371,
+    "lon": -7.0627
+  },
+  {
+    "roll": "72560U",
+    "name": "Tullamore College",
+    "county": "Offaly",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.2759,
+    "lon": -7.4861
+  },
+  {
+    "roll": "76060U",
+    "name": "Davitt College",
+    "county": "Mayo",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.8571,
+    "lon": -9.2903
+  },
+  {
+    "roll": "76066J",
+    "name": "Meánscoil San Nioclás",
+    "county": "Waterford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.0481,
+    "lon": -7.5757
+  },
+  {
+    "roll": "76067L",
+    "name": "Colaiste Pobail Naomh Mhuire",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.237,
+    "lon": -8.677
+  },
+  {
+    "roll": "76069P",
+    "name": "Colaiste Phobáil Ros Cré",
+    "county": "Tipperary",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.9539,
+    "lon": -7.79
+  },
+  {
+    "roll": "76070A",
+    "name": "Coláiste Iósaef",
+    "county": "Limerick",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.404,
+    "lon": -8.5777
+  },
+  {
+    "roll": "76077O",
+    "name": "Larkin Community College",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.3523,
+    "lon": -6.2578
+  },
+  {
+    "roll": "76079S",
+    "name": "Coláiste Phobail Cholmcille",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 55.2647,
+    "lon": -8.2212
+  },
+  {
+    "roll": "76084L",
+    "name": "Moville Community College",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 55.187,
+    "lon": -7.0509
+  },
+  {
+    "roll": "76096S",
+    "name": "Coláiste Mhuirlinne/Merlin College",
+    "county": "Galway",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.2825,
+    "lon": -8.9849
+  },
+  {
+    "roll": "76099B",
+    "name": "Coláiste Chill Mhantáin",
+    "county": "Wicklow",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.9852,
+    "lon": -6.0661
+  },
+  {
+    "roll": "76150V",
+    "name": "Coláiste Pobail Acla",
+    "county": "Mayo",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.9324,
+    "lon": -9.9142
+  },
+  {
+    "roll": "76195U",
+    "name": "Coláiste Chú Chulainn",
+    "county": "Louth",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.0007,
+    "lon": -6.3954
+  },
+  {
+    "roll": "76334I",
+    "name": "St Joseph's Community College",
+    "county": "Mayo",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.9603,
+    "lon": -8.8014
+  },
+  {
+    "roll": "76414G",
+    "name": "Thomond Community College",
+    "county": "Limerick",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 52.6784,
+    "lon": -8.6491
+  },
+  {
+    "roll": "81010J",
+    "name": "St Columba's Comprehensive School",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.7996,
+    "lon": -8.2861
+  },
+  {
+    "roll": "81011L",
+    "name": "The Royal and Prior School",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.8761,
+    "lon": -7.5903
+  },
+  {
+    "roll": "81012N",
+    "name": "Scoil Chuimsitheach Chiaráin",
+    "county": "Galway",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.2622,
+    "lon": -9.5978
+  },
+  {
+    "roll": "81017A",
+    "name": "TRINITY COMPREHENSIVE SCHOOL",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.3927,
+    "lon": -6.2628
+  },
+  {
+    "roll": "91302F",
+    "name": "Phobailscoil Iosolde",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3485,
+    "lon": -6.3769
+  },
+  {
+    "roll": "91305L",
+    "name": "Ballinteer Community School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.2815,
+    "lon": -6.2608
+  },
+  {
+    "roll": "91310E",
+    "name": "Cabinteely Community School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.2619,
+    "lon": -6.1463
+  },
+  {
+    "roll": "91316Q",
+    "name": "Blakestown Community School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.396,
+    "lon": -6.4034
+  },
+  {
+    "roll": "91318U",
+    "name": "The Donahies Community School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3931,
+    "lon": -6.1731
+  },
+  {
+    "roll": "91330K",
+    "name": "Holy Child Community School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.276,
+    "lon": -6.1365
+  },
+  {
+    "roll": "91332O",
+    "name": "St Marks Community School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.2914,
+    "lon": -6.3889
+  },
+  {
+    "roll": "91335U",
+    "name": "Tallaght Community School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.2947,
+    "lon": -6.3386
+  },
+  {
+    "roll": "91337B",
+    "name": "Killinarden Community School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.2761,
+    "lon": -6.3973
+  },
+  {
+    "roll": "91338D",
+    "name": "St Aidan's Community School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 53.2866,
+    "lon": -6.4125
+  },
+  {
+    "roll": "91343T",
+    "name": "St. Tiernan's Community School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.2816,
+    "lon": -6.239
+  },
+  {
+    "roll": "91344V",
+    "name": "Rosmini Community School",
+    "county": "Dublin",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.3712,
+    "lon": -6.2477
+  },
+  {
+    "roll": "91360T",
+    "name": "Community School",
+    "county": "Kilkenny",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.8037,
+    "lon": -7.2157
+  },
+  {
+    "roll": "91376L",
+    "name": "St. Kilian's Community School",
+    "county": "Wicklow",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.1853,
+    "lon": -6.1268
+  },
+  {
+    "roll": "91397T",
+    "name": "Bishopstown Community School",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 51.8839,
+    "lon": -8.5259
+  },
+  {
+    "roll": "91400F",
+    "name": "Mayfield Community School",
+    "county": "Cork",
+    "level": "Post Primary",
+    "deis_plus": true,
+    "lat": 51.9125,
+    "lon": -8.4436
+  },
+  {
+    "roll": "91406R",
+    "name": "Carndonagh Community School",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 55.2494,
+    "lon": -7.2699
+  },
+  {
+    "roll": "91407T",
+    "name": "Rosses Community School",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.9494,
+    "lon": -8.3521
+  },
+  {
+    "roll": "91408V",
+    "name": "Pobalscoil Chloich Cheannfhaola",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 55.1418,
+    "lon": -8.0997
+  },
+  {
+    "roll": "91409A",
+    "name": "Pobalscoil Ghaoth Dobhair",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 55.0966,
+    "lon": -8.2786
+  },
+  {
+    "roll": "91411K",
+    "name": "Scoil Phobail Mhic Dara",
+    "county": "Galway",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.324,
+    "lon": -9.8178
+  },
+  {
+    "roll": "91412M",
+    "name": "Scoil Phobail",
+    "county": "Galway",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.4783,
+    "lon": -10.0216
+  },
+  {
+    "roll": "91426A",
+    "name": "Mountmellick Community School",
+    "county": "Laois",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.118,
+    "lon": -7.3276
+  },
+  {
+    "roll": "91431Q",
+    "name": "Ramsgrange Community School",
+    "county": "Wexford",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.2454,
+    "lon": -6.9162
+  },
+  {
+    "roll": "91441T",
+    "name": "Ardee Community School",
+    "county": "Louth",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.8512,
+    "lon": -6.5463
+  },
+  {
+    "roll": "91448K",
+    "name": "Kilrush Community School",
+    "county": "Clare",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 52.6422,
+    "lon": -9.4835
+  },
+  {
+    "roll": "91461C",
+    "name": "Ballyhaunis Community School",
+    "county": "Mayo",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.7659,
+    "lon": -8.7806
+  },
+  {
+    "roll": "91491L",
+    "name": "St.Brendan's Community School",
+    "county": "Offaly",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.1051,
+    "lon": -7.9164
+  },
+  {
+    "roll": "91493P",
+    "name": "Castlerea Community School",
+    "county": "Roscommon",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.7657,
+    "lon": -8.4835
+  },
+  {
+    "roll": "91506V",
+    "name": "Coláiste Cholmcille",
+    "county": "Donegal",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 54.5032,
+    "lon": -8.1843
+  },
+  {
+    "roll": "91508C",
+    "name": "Boyne Community School",
+    "county": "Meath",
+    "level": "Post Primary",
+    "deis_plus": false,
+    "lat": 53.5506,
+    "lon": -6.7843
+  }
+]
